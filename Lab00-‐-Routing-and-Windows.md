@@ -3,6 +3,8 @@
 
 Prerequisites: SYS-255
 
+### Before starting take a snapshot of every single VM!
+
 This lab will rely on some of the skills you have already learned in Systems Administration 1 and Network Protocols.  You will build a simple network that will serve as the foundation for future labs.  It is important that you make this a reliable build that you have total familiarity with because subsequent activities will use this architecture as a point of departure.
 
 ## Requirements
@@ -131,6 +133,8 @@ Should look like this:
 
 ### You should now have internet access!
 
+From here on out I did not include as many notes because I want to be able to remember the process. I still included notes for reference because I am human and can forget things. Important notes: 
+
 ## AD01 - Server Core
 
 1. Change and record the new administrator password for the Server Core machine.
@@ -216,11 +220,35 @@ Once all of this is done have WKS01 join the domain
 
 ## Deliverables:
 
-Deliverable 1:
+Deliverable 1: Invoke powershell on mgmt01 and query the active directory for your three Windows computers:
+
 ![image](https://github.com/user-attachments/assets/a2bc5294-8faf-4170-9004-3cd4ae4b2ec7)
-Deliverable 2:
-Deliverable 2:
-Deliverable 2:
+
+Deliverable 2: Enumerate your two named Domain Users (adjust filter for your name)
+
+![image](https://github.com/user-attachments/assets/7339a268-112f-412d-a21f-0b59c2390948)
+
+Deliverable 3: Print your DNS Server address and DNS A Records
+
+![image](https://github.com/user-attachments/assets/2544b07a-9494-47c4-93eb-9ceb31b490f6)
+
+Deliverable 4: Check the first 3 hops of your route.  Your network route should go through fw01's LAN interface(10.0.5.2) to the WAN default gateway 10.0.17.2 and then out through the CYBER.LOCAL default gateway on the 192.168.4.0/24 Network.  You can use the powershell or the traditional tracert method.  Provide a screenshot.
+
+![image](https://github.com/user-attachments/assets/6e3019cd-dd0e-4efa-9605-d1f451d87dbb)
+
+Deliverable 5: Deliverable 3 asked for A records.  Figure out how to enumerate all the PTR records.  Provide the command and the output PTR records.  Here's what the output should look like:
+
+![image](https://github.com/user-attachments/assets/812ca35d-5e65-43ec-9ebd-953816eea04a)
+
+
+# TroubleShooting Steps:
+
+1. Make sure you had the correct Syntax
+2. Ensure you make sure your IPs are all set correctly
+3. Ensure you are on the correct account (Admin/Domain Admin)
+4. If all three previous steps are correctly then make sure you know how to navigate to desginated area (use google if you need help)
+5. check all previous steps to ensure they are correct
+6. If you are locked out or did something you can't undo, then revert to your snapshot :(
 
 
 
