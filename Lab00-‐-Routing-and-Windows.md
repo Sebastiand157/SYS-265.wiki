@@ -12,21 +12,21 @@ This lab will rely on some of the skills you have already learned in Systems Adm
 ### FW01
 Firewall is a pfSense router + firewall + gateway that you will need to configure in order to route traffic between your private network and your public network. As in SYS-255, FW has two network interfaces.  
 You will have your unique public IP address assigned via on the Canvas home page.
-(My IP for this class is 10.0.17.106)
+(My IP for this class is 10.0.17.102)
 
-
-![image](https://github.com/user-attachments/assets/81bddb26-85e1-4bf1-867a-81553b9661f8)
+<img width="930" height="834" alt="demo1" src="https://github.com/user-attachments/assets/b2db5165-0ebb-4889-8eed-472e526e9c3d" />
 
 
 ### Virtual Networking
 The following screenshot below shows the appropriate virtual network configuration for fw01. 
 Notes: (PLEASE MAKE SURE YOU DO THIS, AND THEN SNAPSHOT BEFORE STARTING!)
 
-![image](https://github.com/user-attachments/assets/8028202f-aeeb-4cb7-9347-a79876f5500d)
+<img width="623" height="208" alt="image" src="https://github.com/user-attachments/assets/68a5a65a-89bf-4929-8d16-d2cc53ef9886" />
+
 
 ## Default passwords
-* Rocky VM:  root/Ch@mpl@1n!22
-* Ubuntu VM:  ubuntu/Ch@mpl@1n!22
+* Rocky VM:  root/Ch@mpl@1n!25
+* Ubuntu VM:  ubuntu/Ch@mpl@1n!25
 * pfsense: admin/pfsense
 
 
@@ -36,7 +36,7 @@ Power on your fw01 VM and Open a VM Console
 Find the menu items or icons that allow you to first power on, and then open a web console to your firewall virtual machine.
 This is what it will look like below:
 
-![image](https://github.com/user-attachments/assets/95a45090-7acc-4a12-b395-0b2bc6e7aa7a)
+<img width="621" height="407" alt="demo3" src="https://github.com/user-attachments/assets/e8c41a6c-f821-4914-93ab-326a3fd37146" />
 
 Step 1: Assign Interfaces
 Our interfaces should be assigned in the same order as they appeared in our VMWare configuration, namely the WAN should be associated with the first interface and the LAN should be associated with the second interface. 
@@ -74,7 +74,9 @@ Use the gateway as your IPv4 name server as well
 9. Do not enable a LAN DHCP Server
 10. Do not revert to HTTP
 If you have followed all the steps correctly it should look similar to this:
-![image](https://github.com/user-attachments/assets/fbd37734-4f2b-4cfd-961f-e75cba4b3738)
+
+<img width="620" height="406" alt="demo4" src="https://github.com/user-attachments/assets/e3d8cc65-af09-4803-a63b-6ad1ff5d1973" />
+
 
 ### FW01 done (for now) WKS01 time :)
 
@@ -83,15 +85,14 @@ Figure out how to adjust wks01's VMWare Network Configuration such that it is on
 ### Your hostname/computer name should be set to wks01-yourfirstname.
 
 1. Open File Explorer
-2. Right-click on “This PC”
-3. Click “Properties”
-4. Click on “Change Settings”
-5. Click “Change” next to “To rename this computer…”
-6. Then type: wks01-yourfirstname
-7. Check “firstname” to your real first name.
+2. Right-Click on “This PC”
+3. Click “Properties
+4. If you aren’t on the ‘System Tab’ already then navigate to it
+5. Select the ‘Rename this PC’ option
+6. Change it to wks01-yourfirstname
 
 
-The Windows 10 desktop system (wks01) will display the champuser username which uses its default password (in Canvas). You will need to set up a new local administrator account, which you will use for the rest of the term.
+The Windows 11 desktop system (wks01) will display the champuser username which uses its default password (in Canvas). You will need to set up a new local administrator account, which you will use for the rest of the term.
 Here are [specific instructions](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?usp=sharing) on how to add a new local administrative user.
 
 Proof the local admin account is working:
@@ -107,7 +108,7 @@ Make sure you have the following network configuration items taken care of follo
 ![image](https://github.com/user-attachments/assets/6b1a5235-e352-42ca-97a6-e418bfcedeb1)
 
 ### fw01 gui configuration
-You may have noticed that your Windows 10 system is not connected to the internet, so we will need to adjust our firewall (fw01) to make this happen.  Navigate to fw01's IP LAN IP address (bypass any certificate warning).
+You may have noticed that your Windows 11 system is not connected to the internet, so we will need to adjust our firewall (fw01) to make this happen.  Navigate to fw01's IP LAN IP address (bypass any certificate warning).
 
 Note: If you are not able to access this page then you have an issue that you must go back and check for
 
